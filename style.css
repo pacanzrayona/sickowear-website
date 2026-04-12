@@ -5,7 +5,7 @@ background:#f4f4f4;
 text-align:center;
 }
 
-
+/* HEADER */
 header{
 background:#222;
 color:white;
@@ -23,7 +23,7 @@ nav a.active{
 color:orange;
 }
 
-
+/* HERO */
 .hero{
 height:400px;
 background:url("images/hero.jpg") center/cover no-repeat;
@@ -38,7 +38,7 @@ padding:20px;
 color:white;
 }
 
-
+/* BUTTON */
 .btn{
 background:orange;
 padding:10px 20px;
@@ -48,7 +48,7 @@ display:inline-block;
 margin-top:10px;
 }
 
-
+/* PRODUCTS */
 .products{
 display:flex;
 justify-content:center;
@@ -72,14 +72,14 @@ object-fit:cover;
 border-radius:8px;
 }
 
-
+/* FORM */
 form input, textarea{
 margin:5px;
 padding:8px;
 width:200px;
 }
 
-
+/* FOOTER */
 footer{
 background:#222;
 color:white;
